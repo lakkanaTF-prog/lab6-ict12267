@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italiano Delizioso | ร้านอาหารอิตาเลียน</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="AS6-68089078.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ITALIANO</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <button id="dark-mode-toggle" class="toggle-btn">🌓 Mode</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>รสชาติอิตาเลียนแท้ๆ ที่คุณหลงรัก</h1>
+            <p>สัมผัสประสบการณ์ความอร่อยจากสูตรดั้งเดิมส่งตรงจากกรุงโรม</p>
+            <a href="#menu" class="cta-button">จองโต๊ะตอนนี้</a>
+        </div>
+    </header>
+
+    <section class="description">
+        <h2>วัตถุดิบพรีเมียม สดใหม่ทุกวัน</h2>
+        <p>เราเลือกใช้เฉพาะมะเขือเทศนำเข้าจากแคว้นกัมปาเนีย และชีสมอสซาเรลล่าสด เพื่อให้ทุกคำคือรสชาติอิตาเลียนที่แท้จริง</p>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="food/tomato.png" alt="Pizza"></div>
+            <div class="gallery-item"><img src="food/bread.jpg" alt="Pasta"></div>
+            <div class="gallery-item"><img src="food/cheese.jpg" alt="Dessert"></div>
+            <div class="gallery-item"><img src="food/pastaZ.jpg" alt="Atmosphere"></div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-cards">
+        <div class="card">
+            <img src="food/pizza.jpg" alt="Menu 1">
+            <div class="card-body">
+                <h3>Pizza Margherita</h3>
+                <p>พิซซ่าหน้าพื้นเมืองที่เรียบง่ายแต่เข้มข้นด้วยรสชาติมะเขือเทศและโหระพา</p>
+                <button class="card-btn">สั่งอาหาร</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="food/pasta.jpg" alt="Menu 2">
+            <div class="card-body">
+                <h3>Pasta Pesto</h3>
+                <p>เส้นพาสต้าเหนียวนุ่มคลุกเคล้าซอสโหระพาสีเขียวสดใสและถั่วพินนาทต้า</p>
+                <button class="card-btn">สั่งอาหาร</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="food/tiramisu.jpg" alt="Menu 3">
+            <div class="card-body">
+                <h3>Tiramisu Original</h3>
+                <p>ของหวานขึ้นชื่อที่ใช้กาแฟเอสเปรสโซ่คุณภาพสูงและชีสมาสคาร์โปเน</p>
+                <button class="card-btn">สั่งอาหาร</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="food/lasagna.jpg" alt="Menu 4">
+            <div class="card-body">
+                <h3>Lasagna Beef</h3>
+                <p>ลาซานญ่าเนื้อชั้นเลิศ สลับชั้นกับซอสเบชาเมลและชีสเยิ้มๆ</p>
+                <button class="card-btn">สั่งอาหาร</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>จัดทำโดย น.ส.ลักขณา ป้อมยุคล 68089078</p>
+        <p>Italiano Delizioso &copy; 2024 | All Rights Reserved</p>
+        
+        <div class="social-container">
+            <a href="https://www.facebook.com/spu.informatics/?locale=th_TH" target="_blank" class="social-icon">
+                <img src="icon/facebook.webp" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/it__spu/" target="_blank" class="social-icon">
+                <img src="icon/Instagram.webp" alt="Instagram">
+            </a>
+            <a href="javascript:void(0)" class="social-icon" onclick="openModal('qr-line')">
+                <img src="icon/LINE.webp" alt="Line">
+            </a>
+        </div>
+    </footer>
+
+    <a href="#home" id="backToTop" title="Go to top" style="display: none; position: fixed; bottom: 30px; right: 30px; z-index: 100; background: #e67e22; color: white; width: 45px; height: 45px; text-align: center; line-height: 45px; border-radius: 50%; text-decoration: none;">↑</a>
+
+    <div id="qr-modal" class="modal-overlay" onclick="closeModal()" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 2000; justify-content: center; align-items: center;">
+        <div class="modal-content" onclick="event.stopPropagation()" style="background: white; padding: 25px; border-radius: 15px; text-align: center; position: relative; width: 280px;">
+            <span class="close-btn" onclick="closeModal()" style="position: absolute; top: 5px; right: 12px; font-size: 28px; cursor: pointer; color: #999;">&times;</span>
+            <img id="qr-image" src="icon/qrLINE.jpg" alt="Line QR Code" style="width: 100%; border-radius: 5px;">
+            <p style="margin-top:10px; color:#333;">Scan to add our Line</p>
+        </div>
+    </div>
+
+    <script>
+        const btn = document.getElementById('dark-mode-toggle');
+        btn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        window.onscroll = function() {
+            const btt = document.getElementById("backToTop");
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                btt.style.display = "block";
+            } else {
+                btt.style.display = "none";
+            }
+        };
+
+        function openModal(id) {
+            document.getElementById('qr-modal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('qr-modal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
